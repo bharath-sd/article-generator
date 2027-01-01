@@ -1,5 +1,7 @@
 streamlit
 wikipedia 
 langchain
+langchain-openai
+langchain-core
 openai
 chromadb
